@@ -38,10 +38,10 @@ const Footer = () => {
           <a href={SOCIAL_LINKS.twitter} target="_blank" rel="noopener noreferrer" className="hover:text-pixel-pink transition-colors">
             <TwitterIcon />
           </a>
-          <a href={SOCIAL_LINKS.twitter} target="_blank" rel="noopener noreferrer" className="hover:text-pixel-pink transition-colors">
+          <a href={SOCIAL_LINKS.medium} target="_blank" rel="noopener noreferrer" className="hover:text-pixel-pink transition-colors">
             <MediumIcon />
           </a>
-          <a href={SOCIAL_LINKS.twitter} target="_blank" rel="noopener noreferrer" className="hover:text-pixel-pink transition-colors">
+          <a href={SOCIAL_LINKS.hashnode} target="_blank" rel="noopener noreferrer" className="hover:text-pixel-pink transition-colors">
             <HashNode />
           </a>
         </div>

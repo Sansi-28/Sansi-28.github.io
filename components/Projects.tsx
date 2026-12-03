@@ -23,8 +23,15 @@ const Projects = () => {
         {PROJECTS.map((project) => (
           <InteractiveCard key={project.title}>
             <PixelatedContainer className="flex flex-col h-full">
-              <div className="border-4 border-pixel-bg">
-                <img src={project.imageUrl} alt={project.title} className="w-full h-auto object-cover" />
+              <div className="border-4 border-pixel-bg bg-black/40 aspect-video overflow-hidden flex items-center justify-center">
+                <img
+                  src={project.imageUrl}
+                  alt={project.title}
+                  onError={(e) => {
+                    (e.currentTarget as HTMLImageElement).style.display = 'none';
+                  }}
+                  className="w-full h-full object-cover"
+                />
               </div>
               <div className="p-4 flex flex-col flex-grow no-tilt-area">
                 <h3 className="text-lg text-pixel-yellow mb-2">{project.title}</h3>
@@ -46,7 +53,7 @@ const Projects = () => {
                   {project.liveUrl && (
                     <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="flex items-center space-x-2 text-sm hover:text-pixel-blue transition-colors">
                       <ExternalLinkIcon />
-                      <span>Live</span>
+                      <span>{project.liveLabel || 'Live'}</span>
                     </a>
                   )}
                 </div>

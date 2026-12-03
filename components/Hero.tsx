@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import PixelatedButton from './PixelatedButton.js';
 import CompanionCharacter from './CompanionCharacter.js';
+import { RESUME_URL } from '../constants';
 
 const useTypingEffect = (text, speed) => {
   const [displayedText, setDisplayedText] = useState('');
@@ -51,10 +52,17 @@ const Hero = () => {
         <p className="max-w-2xl mx-auto text-sm md:text-base leading-relaxed">
           I build robust full-stack web applications with clean architecture, reliable backends, and smooth user interfaces.
         </p>
-        <div className="pt-4">
-          {/* Fix: Added children to PixelatedButton to resolve missing property error. */}
+        <div className="pt-4 flex flex-wrap justify-center gap-4">
           <PixelatedButton as="a" href="#projects">
             View My Work
+          </PixelatedButton>
+          <PixelatedButton
+            as="a"
+            href={RESUME_URL}
+            download="Santosh_Singh_Resume.pdf"
+            className="!bg-pixel-blue hover:!bg-pixel-green"
+          >
+            Download Resume
           </PixelatedButton>
         </div>
       </div>

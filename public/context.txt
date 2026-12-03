@@ -1,0 +1,34 @@
+Name: Santosh Singh
+Education: B.Tech in Computer Science and Engineering, National Institute of Technology (NIT) Manipur (2023–Present, CGPA: 8.03)
+Email: 12santosh28singh@gmail.com
+
+Profile Summary:
+Santosh is a Full Stack Engineer specializing in Java, Spring Boot, and React.js with a strong foundation in Data Structures & Algorithms and System Design. He builds scalable microservices, RESTful APIs, real-time WebSocket/WebRTC platforms, and AI-integrated applications using LLMs and RAG.
+
+Technical Skills:
+- Languages: Java, JavaScript, TypeScript, Python, C/C++
+- Frontend: React.js, Next.js, Redux, Tailwind CSS, HTML5, CSS3, Three.js, AR.js, React-Leaflet
+- Backend & Databases: Spring Boot, Spring Security, Microservices, Hibernate/JPA, RESTful APIs, JWT, WebSockets/STOMP, WebRTC, PostgreSQL, MySQL, MongoDB
+- DevOps & AI: Docker, CI/CD, Git, Linux, LLMs, RAG, LangChain, Vector Databases, OpenCV, NumPy, pandas, scikit-learn
+
+Core Projects:
+1. PowerGuard (2026) — https://github.com/Sansi-28/bizzli
+   AI-Integrated Command Dashboard for MSPDCL built with React, Next.js, TypeScript, Spring Boot, PostgreSQL, React-Leaflet geospatial mapping, and a Python LLM + RAG microservice using Vector Databases for automated anomaly insights.
+2. SkillVerse Network (Feb 2025 – Present) — https://skillverse.santosh-singh.me/ | https://github.com/Sansi-28/SkillVerse-Network
+   P2P skill-exchange marketplace microservice with stateless JWT auth, ACID-compliant double-entry token escrow ledger via Hibernate/JPA, real-time WebSocket/STOMP messaging, and WebRTC video calling.
+3. AR Indoor Navigation (Feb 2025) — https://github.com/Sansi-28/ARNav
+   WebAR indoor navigation using OpenCV computer-vision markers, weighted graph networks with Dijkstra's Algorithm, and 3D Three.js directional overlays. Won 3rd Place at STPI OctaNE CoE AI/AR/VR Hackathon.
+4. KidCode Interpreter — https://kidcode-interpreter.onrender.com/ | https://github.com/Sansi-28/KidCode
+   Multi-platform programming language interpreter with a Java core engine, Spring Boot API, Monaco Editor web IDE, and Swing desktop client used by 50+ students.
+5. Human Activity Detection (HAD) — https://har-mv2w.onrender.com/ | https://github.com/Sansi-28/HAR
+   Real-time ML pipeline classifying human activities from accelerometer and gyroscope data using Python and scikit-learn.
+
+Achievements & Leadership:
+- ICPC 2026 Regionalist: Qualified for Amritapuri Regionals representing NIT Manipur (Team Knull).
+- 1st Prize, Fenomenon 2026: Winner of the flagship hackathon at Manipur Technical University (Team Star Boys, Apr 2026).
+- Smart India Hackathon (SIH) 2025: Ranked Top 6 nationally (Team NeoByte) for Unified Virtual Power Plant (VPP) system design.
+- Competitive Programming: 800+ problems solved — LeetCode 1970 Max Rating (sansi_68), Codeforces 1442 (Sansi_28), CodeChef 3-Star (sansi28).
+- Hacktoberfest 2025 Super Contributor: 10+ accepted PRs across open-source repos.
+- Student Mentor (DSA Study Group, 2024): Mentored 15+ students in Java DSA, improving group problem-solving metrics by 15%.
+- Intra-NIT Chess Tournament (2025): Gold Medalist.
+- Certifications: Full-Stack React with Spring Boot, Advanced Learning Algorithms, Supervised ML, Convolutional Neural Networks.

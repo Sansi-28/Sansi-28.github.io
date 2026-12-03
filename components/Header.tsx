@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { NAV_LINKS } from '../constants.js';
+import { NAV_LINKS, RESUME_URL } from '../constants';
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -17,17 +17,24 @@ const Header = () => {
     <header className={`sticky top-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-pixel-bg/80 backdrop-blur-sm' : 'bg-transparent'}`}>
       <div className="container mx-auto px-4 md:px-8">
         <div className="flex items-center justify-between h-20">
-          <a href="#home" className="text-xl md:text-2xl text-pixel-yellow hover:text-white transition-colors">
+          <a href="#home" className="text-xl md:text-2xl text-pixel-yellow hover:text-white transition-colors whitespace-nowrap shrink-0">
             &lt;PIXELDEV /&gt;
           </a>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex space-x-6">
+          <nav className="hidden md:flex items-center space-x-6">
             {NAV_LINKS.map((link) => (
-              <a key={link.name} href={link.href} className="text-sm uppercase tracking-widest hover:text-pixel-green transition-colors">
+              <a key={link.name} href={link.href} className="text-sm uppercase tracking-widest hover:text-pixel-green transition-colors whitespace-nowrap shrink-0">
                 {link.name}
               </a>
             ))}
+            <a
+              href={RESUME_URL}
+              download="Santosh_Singh_Resume.pdf"
+              className="text-xs uppercase tracking-widest px-3 py-2 border-2 border-pixel-yellow text-pixel-yellow hover:bg-pixel-yellow hover:text-pixel-bg transition-colors whitespace-nowrap shrink-0"
+            >
+              Resume ↓
+            </a>
           </nav>
 
           {/* Mobile Nav Button */}
@@ -56,6 +63,14 @@ const Header = () => {
                 {link.name}
               </a>
             ))}
+            <a
+              href={RESUME_URL}
+              download="Santosh_Singh_Resume.pdf"
+              className="text-xl uppercase tracking-widest px-4 py-2 border-2 border-pixel-yellow text-pixel-yellow hover:bg-pixel-yellow hover:text-pixel-bg transition-colors"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Download Resume ↓
+            </a>
         </nav>
       </div>
     </header>
